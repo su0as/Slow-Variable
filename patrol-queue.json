@@ -1,11 +1,11 @@
 {
-  "generated_on": "2026-11-23T21:03:18.942Z",
-  "generated_on_date": "2026-11-23",
+  "generated_on": "2026-11-30T22:14:51.467Z",
+  "generated_on_date": "2026-11-30",
   "kill_watch_threshold": 0.8,
   "freshness_summary": {
-    "fresh": 156,
-    "aging": 14,
-    "stale": 6,
+    "fresh": 95,
+    "aging": 61,
+    "stale": 20,
     "unknown": 0
   },
   "total_entities_tracked": 176,
