@@ -1,6 +1,6 @@
 # Patrol Queue
 
-Generated 2026-12-15 by `node scripts/patrol-report.js` — pure Node, no network, no AI. This file is a read-only report; nothing here edits the data. See [AGENT_UPDATE.md](AGENT_UPDATE.md) for how to act on it.
+Generated 2026-12-21 by `node scripts/patrol-report.js` — pure Node, no network, no AI. This file is a read-only report; nothing here edits the data. See [AGENT_UPDATE.md](AGENT_UPDATE.md) for how to act on it.
 
 ## Kill-watch alerts
 
@@ -79,4 +79,4 @@ None near trigger. (Threshold: proximity ≥ 0.8 — roughly within 20% of the k
 
 Fresh: 95 · Aging: 61 · Stale: 20 · Unknown vintage: 0 (176 total tracked entities, half_life_days-based — see js/store.js Store.staleStatus)
 
-_Generated on 2026-12-15._
+_Generated on 2026-12-21._
